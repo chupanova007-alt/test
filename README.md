@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Мои Морские Рассказы</title>
+    <title>Мои Рассказы</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
-        <h1>Мои Морские Рассказы</h1>
+        <h1>Мои Рассказы</h1>
         <nav>
             <ul>
                 <li><a href="#home">Главная</a></li>
@@ -52,7 +52,7 @@
     </main>
 
     <footer>
-        <p>&copy; 2024 Мои Морские Рассказы</p>
+        <p>&copy; 2024 Мои Рассказы</p>
     </footer>
     <script src="scripts.js"></script>
 </body>
